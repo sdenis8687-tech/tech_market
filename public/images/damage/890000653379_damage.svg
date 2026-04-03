@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380"
+     width="400" height="380"
+     role="img" aria-label="Схема повреждений: ASUS b1502CG">
+  <title>Схема повреждений: ASUS b1502CG</title>
+  <desc>Визуальная схема обнаруженных дефектов товара ASUS b1502CG. Дефекты: не обнаружены.</desc>
+
+  <style>
+    .damage-marker { cursor: pointer; }
+    .damage-marker:hover circle { opacity: 1; }
+    .damage-marker:hover text { font-weight: 700; }
+  </style>
+
+  <!-- Background -->
+  <rect width="400" height="380" fill="white" rx="8"/>
+
+  <!-- Product name -->
+  <text x="200" y="18" text-anchor="middle" fill="#1F2937"
+        font-size="12" font-weight="600" font-family="Inter, Arial, sans-serif">
+    ASUS b1502CG
+  </text>
+
+  <!-- Device outline -->
+  <g transform="translate(0, 0)">
+    
+    <!-- Laptop screen (lid) -->
+    <path d="M50,20 L350,20 L340,180 L60,180 Z"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Screen area -->
+    <rect x="70" y="30" width="260" height="140" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Hinge -->
+    <rect x="50" y="180" width="300" height="6" rx="2" ry="2"
+          fill="#CBD5E1"/>
+    <!-- Keyboard base -->
+    <path d="M40,186 L360,186 L370,320 L30,320 Z"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Keyboard area -->
+    <rect x="70" y="200" width="260" height="70" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Trackpad -->
+    <rect x="150" y="280" width="100" height="25" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  
+  </g>
+
+  <!-- Damage markers -->
+  
+
+  <!-- Legend -->
+  
+</svg>

@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Сотовые телефоны",
+    "slug": "sotovye-telefony",
+    "count": 94,
+    "icon": "Smartphone"
+  },
+  {
+    "name": "Электроинструмент",
+    "slug": "elektroinstrument",
+    "count": 50,
+    "icon": "Wrench"
+  },
+  {
+    "name": "Ноутбуки",
+    "slug": "noutbuki",
+    "count": 14,
+    "icon": "Laptop"
+  },
+  {
+    "name": "Телевизоры",
+    "slug": "televizory",
+    "count": 11,
+    "icon": "Tv"
+  },
+  {
+    "name": "Строительный инструмент",
+    "slug": "stroitelnyy-instrument",
+    "count": 10,
+    "icon": "HardHat"
+  },
+  {
+    "name": "Умные часы и браслеты",
+    "slug": "umnye-chasy-i-braslety",
+    "count": 5,
+    "icon": "Watch"
+  },
+  {
+    "name": "Пылесосы",
+    "slug": "pylesosy",
+    "count": 5,
+    "icon": "Fan"
+  },
+  {
+    "name": "Бензоинструмент",
+    "slug": "benzoinstrument",
+    "count": 4,
+    "icon": "Fuel"
+  },
+  {
+    "name": "Колонки",
+    "slug": "kolonki",
+    "count": 4,
+    "icon": "Speaker"
+  },
+  {
+    "name": "Игровые приставки",
+    "slug": "igrovye-pristavki",
+    "count": 4,
+    "icon": "Gamepad2"
+  },
+  {
+    "name": "Сварочное оборудование",
+    "slug": "svarochnoe-oborudovanie",
+    "count": 4,
+    "icon": "Flame"
+  },
+  {
+    "name": "Фотоаппараты",
+    "slug": "fotoapparaty",
+    "count": 3,
+    "icon": "Camera"
+  },
+  {
+    "name": "Прочее",
+    "slug": "prochee",
+    "count": 3,
+    "icon": "Package"
+  },
+  {
+    "name": "Ручной инструмент",
+    "slug": "ruchnoy-instrument",
+    "count": 3,
+    "icon": "Hammer"
+  },
+  {
+    "name": "Мониторы",
+    "slug": "monitory",
+    "count": 2,
+    "icon": "Monitor"
+  },
+  {
+    "name": "Пневмоинструмент",
+    "slug": "pnevmoinstrument",
+    "count": 2,
+    "icon": "Wind"
+  },
+  {
+    "name": "Аксессуары для компьютеров",
+    "slug": "aksessuary-dlya-kompyuterov",
+    "count": 1,
+    "icon": "Mouse"
+  },
+  {
+    "name": "Зарядные устройства",
+    "slug": "zaryadnye-ustroystva",
+    "count": 1,
+    "icon": "BatteryCharging"
+  },
+  {
+    "name": "Рации",
+    "slug": "ratsii",
+    "count": 1,
+    "icon": "Radio"
+  },
+  {
+    "name": "Товары для кухни",
+    "slug": "tovary-dlya-kukhni",
+    "count": 1,
+    "icon": "ChefHat"
+  },
+  {
+    "name": "Музыкальные центры",
+    "slug": "muzykalnye-tsentry",
+    "count": 1,
+    "icon": "Music"
+  },
+  {
+    "name": "Проекторы",
+    "slug": "proektory",
+    "count": 1,
+    "icon": "Projector"
+  },
+  {
+    "name": "Швейные машины",
+    "slug": "shveynye-mashiny",
+    "count": 1,
+    "icon": "Scissors"
+  }
+]

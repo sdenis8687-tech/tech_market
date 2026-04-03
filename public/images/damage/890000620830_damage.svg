@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370"
+     width="400" height="370"
+     role="img" aria-label="Схема повреждений: Игровой монитор JBEE T24">
+  <title>Схема повреждений: Игровой монитор JBEE T24</title>
+  <desc>Визуальная схема обнаруженных дефектов товара Игровой монитор JBEE T24. Дефекты: царапины, снижена ёмкость АКБ.</desc>
+
+  <style>
+    .damage-marker { cursor: pointer; }
+    .damage-marker:hover circle { opacity: 1; }
+    .damage-marker:hover text { font-weight: 700; }
+  </style>
+
+  <!-- Background -->
+  <rect width="400" height="370" fill="white" rx="8"/>
+
+  <!-- Product name -->
+  <text x="200" y="18" text-anchor="middle" fill="#1F2937"
+        font-size="12" font-weight="600" font-family="Inter, Arial, sans-serif">
+    Игровой монитор JBEE T24
+  </text>
+
+  <!-- Device outline -->
+  <g transform="translate(0, 0)">
+    
+    <!-- TV outer frame -->
+    <rect x="30" y="30" width="340" height="220" rx="8" ry="8"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Screen -->
+    <rect x="42" y="42" width="316" height="196" rx="2" ry="2"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Stand -->
+    <rect x="165" y="250" width="70" height="8" rx="2" ry="2"
+          fill="#CBD5E1"/>
+    <rect x="130" y="258" width="140" height="6" rx="3" ry="3"
+          fill="#CBD5E1"/>
+    <!-- Brand area -->
+    <circle cx="200" cy="257" r="3" fill="#E2E8F0"/>
+  
+  </g>
+
+  <!-- Damage markers -->
+  
+    <!-- Defect 1: Царапины -->
+    <g class="damage-marker" data-type="scratch" data-label="Царапины">
+      <!-- Pulse animation ring -->
+      <circle cx="200" cy="60" r="10" fill="#FFA500" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="200" cy="60" r="10" fill="#FFA500" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(200, 60)">
+        <path d="M-4,-4 L4,4 M-4,4 L4,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="216" y="64" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Царапины
+      </text>
+      <!-- Connecting line -->
+      <line x1="210" y1="60"
+            x2="214" y2="60"
+            stroke="#FFA500" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+    <!-- Defect 2: Батарея изношена -->
+    <g class="damage-marker" data-type="battery" data-label="Батарея изношена">
+      <!-- Pulse animation ring -->
+      <circle cx="60" cy="150" r="10" fill="#FF6347" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="60" cy="150" r="10" fill="#FF6347" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(60, 150)">
+        <path d="M-3,-4 L-3,3 L3,3 L3,-4 M-1,-4 L-1,-6 L1,-6 L1,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="76" y="154" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Батарея изношена
+      </text>
+      <!-- Connecting line -->
+      <line x1="70" y1="150"
+            x2="74" y2="150"
+            stroke="#FF6347" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+
+  <!-- Legend -->
+  
+    <g class="damage-legend">
+      <text x="10" y="298" fill="#374151" font-size="11" font-weight="600"
+            font-family="Inter, Arial, sans-serif">
+        Обнаруженные дефекты:
+      </text>
+      
+      <circle cx="20" cy="310" r="5" fill="#FFA500"/>
+      <text x="32" y="314" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Царапины
+      </text>
+    
+      <circle cx="20" cy="330" r="5" fill="#FF6347"/>
+      <text x="32" y="334" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Батарея изношена
+      </text>
+    
+    </g>
+  
+</svg>

@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# AI-generated images — ВКЛЮЧАЕМ в git (нужны для Docker build на VPS)
+# public/images/products/*.webp  — НЕ игнорируем! Иначе на VPS при docker build фото не будет
+# public/images/damage/*.svg     — НЕ игнорируем!
+
+# Figma exports (большие PNG, можно перегенерить)
+docs/figma-exports/
+
+# Claude Code local settings
+.claude/
+.mcp.json
+
+# logs
+npm-debug.log*
+scripts/failed-images.json
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# lighthouse
+lighthouse-report.json

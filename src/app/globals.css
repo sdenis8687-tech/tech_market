@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* === Design System from Figma (ПРОСТО 585) === */
+
+:root {
+  /* Brand */
+  --brand-red: #C92938;
+  --brand-red-bright: #E31E24;
+  --brand-red-dark: #9B1B30;
+
+  /* Grading */
+  --grade-excellent: #16A34A;
+  --grade-good: #EAB308;
+  --grade-fair: #F97316;
+
+  /* Light theme (default) */
+  --background: #FFFFFF;
+  --background-secondary: #F5F5F5;
+  --background-tertiary: #FAFAFA;
+  --foreground: #1A1A1A;
+  --foreground-secondary: #333333;
+  --foreground-muted: #6B7280;
+  --foreground-hint: #888888;
+  --border: #E5E7EB;
+  --border-light: #F3F4F6;
+
+  /* Surfaces */
+  --card: #FFFFFF;
+  --card-hover: #FAFAFA;
+  --overlay: rgba(0, 0, 0, 0.5);
+}
+
+.dark {
+  --background: #0A0A0A;
+  --background-secondary: #141414;
+  --background-tertiary: #1A1A1A;
+  --foreground: #EDEDED;
+  --foreground-secondary: #D4D4D4;
+  --foreground-muted: #9CA3AF;
+  --foreground-hint: #6B7280;
+  --border: #262626;
+  --border-light: #1F1F1F;
+
+  --card: #141414;
+  --card-hover: #1A1A1A;
+  --overlay: rgba(0, 0, 0, 0.7);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
+  --color-foreground: var(--foreground);
+  --color-foreground-secondary: var(--foreground-secondary);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-hint: var(--foreground-hint);
+  --color-border: var(--border);
+  --color-border-light: var(--border-light);
+  --color-card: var(--card);
+  --color-card-hover: var(--card-hover);
+  --color-overlay: var(--overlay);
+
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-bright: var(--brand-red-bright);
+  --color-brand-red-dark: var(--brand-red-dark);
+
+  --color-grade-excellent: var(--grade-excellent);
+  --color-grade-good: var(--grade-good);
+  --color-grade-fair: var(--grade-fair);
+
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(40px) saturate(180%);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Skeleton shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--background-secondary) 25%, var(--background-tertiary) 50%, var(--background-secondary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+}

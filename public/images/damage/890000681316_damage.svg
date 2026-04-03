@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 400"
+     width="240" height="400"
+     role="img" aria-label="Схема повреждений: болгарка  BOSCH PWS 650">
+  <title>Схема повреждений: болгарка  BOSCH PWS 650</title>
+  <desc>Визуальная схема обнаруженных дефектов товара болгарка  BOSCH PWS 650. Дефекты: царапины, снижена ёмкость АКБ.</desc>
+
+  <style>
+    .damage-marker { cursor: pointer; }
+    .damage-marker:hover circle { opacity: 1; }
+    .damage-marker:hover text { font-weight: 700; }
+  </style>
+
+  <!-- Background -->
+  <rect width="240" height="400" fill="white" rx="8"/>
+
+  <!-- Product name -->
+  <text x="120" y="18" text-anchor="middle" fill="#1F2937"
+        font-size="12" font-weight="600" font-family="Inter, Arial, sans-serif">
+    болгарка  BOSCH PWS 650
+  </text>
+
+  <!-- Device outline -->
+  <g transform="translate(0, 0)">
+    
+    <!-- Tool body (generic power tool shape) -->
+    <!-- Motor housing -->
+    <ellipse cx="120" cy="80" rx="50" ry="35"
+             fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Body -->
+    <rect x="85" y="100" width="70" height="80" rx="6" ry="6"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Grip/handle -->
+    <path d="M95,180 L85,280 Q85,295 100,295 L140,295 Q155,295 155,280 L145,180"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Trigger -->
+    <path d="M105,200 Q115,220 110,230"
+          fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+    <!-- Chuck/bit area -->
+    <rect x="110" y="40" width="20" height="25" rx="3" ry="3"
+          fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  
+  </g>
+
+  <!-- Damage markers -->
+  
+    <!-- Defect 1: Царапины -->
+    <g class="damage-marker" data-type="scratch" data-label="Царапины">
+      <!-- Pulse animation ring -->
+      <circle cx="120" cy="60" r="10" fill="#FFA500" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="120" cy="60" r="10" fill="#FFA500" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(120, 60)">
+        <path d="M-4,-4 L4,4 M-4,4 L4,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="136" y="64" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Царапины
+      </text>
+      <!-- Connecting line -->
+      <line x1="130" y1="60"
+            x2="134" y2="60"
+            stroke="#FFA500" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+    <!-- Defect 2: Батарея изношена -->
+    <g class="damage-marker" data-type="battery" data-label="Батарея изношена">
+      <!-- Pulse animation ring -->
+      <circle cx="60" cy="160" r="10" fill="#FF6347" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="60" cy="160" r="10" fill="#FF6347" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(60, 160)">
+        <path d="M-3,-4 L-3,3 L3,3 L3,-4 M-1,-4 L-1,-6 L1,-6 L1,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="76" y="164" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Батарея изношена
+      </text>
+      <!-- Connecting line -->
+      <line x1="70" y1="160"
+            x2="74" y2="160"
+            stroke="#FF6347" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+
+  <!-- Legend -->
+  
+    <g class="damage-legend">
+      <text x="10" y="328" fill="#374151" font-size="11" font-weight="600"
+            font-family="Inter, Arial, sans-serif">
+        Обнаруженные дефекты:
+      </text>
+      
+      <circle cx="20" cy="340" r="5" fill="#FFA500"/>
+      <text x="32" y="344" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Царапины
+      </text>
+    
+      <circle cx="20" cy="360" r="5" fill="#FF6347"/>
+      <text x="32" y="364" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Батарея изношена
+      </text>
+    
+    </g>
+  
+</svg>

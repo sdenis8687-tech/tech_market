@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420"
+     width="400" height="420"
+     role="img" aria-label="Схема повреждений: THUNDEROBOT 911 Plus i5-13500H RT">
+  <title>Схема повреждений: THUNDEROBOT 911 Plus i5-13500H RT</title>
+  <desc>Визуальная схема обнаруженных дефектов товара THUNDEROBOT 911 Plus i5-13500H RT. Дефекты: царапины, снижена ёмкость АКБ.</desc>
+
+  <style>
+    .damage-marker { cursor: pointer; }
+    .damage-marker:hover circle { opacity: 1; }
+    .damage-marker:hover text { font-weight: 700; }
+  </style>
+
+  <!-- Background -->
+  <rect width="400" height="420" fill="white" rx="8"/>
+
+  <!-- Product name -->
+  <text x="200" y="18" text-anchor="middle" fill="#1F2937"
+        font-size="12" font-weight="600" font-family="Inter, Arial, sans-serif">
+    THUNDEROBOT 911 Plus i5-13500H RT
+  </text>
+
+  <!-- Device outline -->
+  <g transform="translate(0, 0)">
+    
+    <!-- Laptop screen (lid) -->
+    <path d="M50,20 L350,20 L340,180 L60,180 Z"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Screen area -->
+    <rect x="70" y="30" width="260" height="140" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Hinge -->
+    <rect x="50" y="180" width="300" height="6" rx="2" ry="2"
+          fill="#CBD5E1"/>
+    <!-- Keyboard base -->
+    <path d="M40,186 L360,186 L370,320 L30,320 Z"
+          fill="none" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Keyboard area -->
+    <rect x="70" y="200" width="260" height="70" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Trackpad -->
+    <rect x="150" y="280" width="100" height="25" rx="4" ry="4"
+          fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  
+  </g>
+
+  <!-- Damage markers -->
+  
+    <!-- Defect 1: Царапины -->
+    <g class="damage-marker" data-type="scratch" data-label="Царапины">
+      <!-- Pulse animation ring -->
+      <circle cx="200" cy="60" r="10" fill="#FFA500" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="200" cy="60" r="10" fill="#FFA500" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(200, 60)">
+        <path d="M-4,-4 L4,4 M-4,4 L4,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="216" y="64" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Царапины
+      </text>
+      <!-- Connecting line -->
+      <line x1="210" y1="60"
+            x2="214" y2="60"
+            stroke="#FFA500" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+    <!-- Defect 2: Батарея изношена -->
+    <g class="damage-marker" data-type="battery" data-label="Батарея изношена">
+      <!-- Pulse animation ring -->
+      <circle cx="80" cy="130" r="10" fill="#FF6347" opacity="0.2">
+        <animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.2;0.05;0.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Marker circle -->
+      <circle cx="80" cy="130" r="10" fill="#FF6347" opacity="0.9"
+              stroke="white" stroke-width="2"/>
+      <!-- Marker icon -->
+      <g transform="translate(80, 130)">
+        <path d="M-3,-4 L-3,3 L3,3 L3,-4 M-1,-4 L-1,-6 L1,-6 L1,-4" stroke="white" stroke-width="1.5" fill="none"/>
+      </g>
+      <!-- Label -->
+      <text x="96" y="134" text-anchor="start"
+            fill="#374151" font-size="11" font-family="Inter, Arial, sans-serif"
+            font-weight="500">
+        Батарея изношена
+      </text>
+      <!-- Connecting line -->
+      <line x1="90" y1="130"
+            x2="94" y2="130"
+            stroke="#FF6347" stroke-width="1" opacity="0.5" stroke-dasharray="3,3"/>
+    </g>
+  
+
+  <!-- Legend -->
+  
+    <g class="damage-legend">
+      <text x="10" y="348" fill="#374151" font-size="11" font-weight="600"
+            font-family="Inter, Arial, sans-serif">
+        Обнаруженные дефекты:
+      </text>
+      
+      <circle cx="20" cy="360" r="5" fill="#FFA500"/>
+      <text x="32" y="364" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Царапины
+      </text>
+    
+      <circle cx="20" cy="380" r="5" fill="#FF6347"/>
+      <text x="32" y="384" fill="#6B7280" font-size="10" font-family="Inter, Arial, sans-serif">
+        Батарея изношена
+      </text>
+    
+    </g>
+  
+</svg>
